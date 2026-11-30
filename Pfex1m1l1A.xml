@@ -1,28 +1,28 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv source-info-name="40Media">
   <channel id="z21">
-    <display-name>Channel</display-name>
+    <display-name>z21</display-name>
   </channel>
   <channel id="z20">
-    <display-name>Drama</display-name>
+    <display-name>z20</display-name>
   </channel>
   <channel id="z22">
-    <display-name>Family</display-name>
+    <display-name>z22</display-name>
   </channel>
   <channel id="z23">
-    <display-name>Movies</display-name>
+    <display-name>z23</display-name>
   </channel>
   <channel id="z24">
-    <display-name>Life</display-name>
+    <display-name>z24</display-name>
   </channel>
   <channel id="z25">
-    <display-name>Classic</display-name>
+    <display-name>z25</display-name>
   </channel>
   <channel id="z26">
-    <display-name>Extreme</display-name>
+    <display-name>z26</display-name>
   </channel>
   <channel id="z27">
-    <display-name>Comedy</display-name>
+    <display-name>z27</display-name>
   </channel>
   <programme start="20261130113955 +0000" stop="20261130134831 +0000" channel="z23">
     <title>Romper el círculo</title>
