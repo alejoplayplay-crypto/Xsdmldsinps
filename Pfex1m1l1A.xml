@@ -452,21 +452,6 @@
     <title lang="es">FBI • Anillo de fuego</title>
     <desc lang="es">Anillo de fuego | El grupo terrorista somalí responsable de la muerte del agente Hobbs vuelve a salir a la superficie, por lo que el equipo sale a buscarlos para derribarlo para siempre, en el final de la sexta temporada de FBI.</desc>
   </programme>
-  <programme start="20261201105036 +0000" stop="20261201132116 +0000" channel="z26">
-    <title>Batman: El caballero de la noche</title>
-    <desc>Cuando la amenaza conocida como el Joker causa estragos y caos en la gente de Ciudad Gótica, Batman debe aceptar una de las mayores pruebas psicológicas y físicas de su capacidad para luchar contra la injusticia.</desc>
-    <category>Acción</category>
-  </programme>
-  <programme start="20261201105546 +0000" stop="20261201130141 +0000" channel="z24">
-    <title>Orgullo y Prejuicio</title>
-    <desc>Las cinco hermanas Bennet han sido criadas por una madre obsesionada por encontrarles marido. Pero una de ellas, Lizzie, inteligente y con carácter, desea una vida con perspectivas más abiertas, un anhelo respaldado por su padre. Cuando el señor Bingley, un soltero rico, y su...</desc>
-    <category>Drama</category>
-  </programme>
-  <programme start="20261201110928 +0000" stop="20261201125058 +0000" channel="z23">
-    <title>El reinado del fuego</title>
-    <desc>En el Londres actual, Quinn, un niño de 12 años, despierta por error a un enorme dragón de su letargo de siglos. Veinte años más tarde, pueden apreciarse las devastadoras consecuencias del paso de la bestia y de sus vástagos en la práctica totalidad del planeta. Los dragones s...</desc>
-    <category>Aventura</category>
-  </programme>
   <programme start="20261201111500 +0000" stop="20261201120000 +0000" channel="z18">
     <title lang="es">Enterrado en el Jardín • Asesinatos en Maine</title>
     <desc lang="es">Asesinatos en Maine | Para la mayoría de las personas el patio trasero es un refugio seguro, un lugar en que los niños pueden jugar y las familias y amigos pueden reunirse. Pero a veces hay algo siniestro acechando tras los setos y vallas. En este episodio, cuando una joven madre en Newport Maine desaparece, el caso se enfría hasta que otra madre desaparece repentinamente, lo que desencadena una investigación que conduce a un juego mortal del gato y el ratón y a macabros descubrimientos en un patio trasero rústico.</desc>
@@ -483,11 +468,6 @@
     <title lang="es">Hollywood on Set • Hasta pronto, Christopher Robin; Feliz día de tu muerte; Tan distinto como yo</title>
     <desc lang="es">Hasta pronto, Christopher Robin; Feliz día de tu muerte; Tan distinto como yo | Imágenes del rodaje de "Adiós, Christopher Robin", "Feliz cumpleaños" y "Todos somos iguales".</desc>
   </programme>
-  <programme start="20261201113333 +0000" stop="20261201125727 +0000" channel="z20">
-    <title>Detective por error</title>
-    <desc>Un caso de confusión de identidades obliga a un duro agente federal a unirse con un vendedor dental para lograr terminar su operación.</desc>
-    <category>Acción</category>
-  </programme>
   <programme start="20261201120000 +0000" stop="20261201122500 +0000" channel="z18">
     <title lang="es">Centro de crisis 911 • Los primeros, primeros en responder</title>
     <desc lang="es">Los primeros, primeros en responder | ¡Es la mejor época del año para los despachadores! Comienza oficialmente la semana de agradecimiento a los operadores y, aunque la moral está alta, el índice de delincuencia parece ser mayor.</desc>
@@ -500,26 +480,9 @@
     <title lang="es">Ghosts • Piloto</title>
     <desc lang="es">Piloto | Samantha y Jay tiran tanto el dinero como la prudencia por la ventana cuando deciden convertir la casa de campo que heredaron en un hotel de media pensión y se encuentran con que está habitada por los obstinados espíritus de residentes muertos que la consideran su hogar.</desc>
   </programme>
-  <programme start="20261201120023 +0000" stop="20261201123022 +0000" channel="z25">
-    <title>El Chavo</title>
-    <sub-title>El viejo del costal - parte 1</sub-title>
-    <desc>Doña Florinda reprende a Quico diciendo que los niños desobedientes son llevados por el ropavejero. Al mismo tiempo, Don Ramón comienza a trabajar vendiendo cosas viejas y los niños piensan que él vino a llevar a Quico.</desc>
-    <category>Serie</category>
-  </programme>
-  <programme start="20261201120137 +0000" stop="20261201123151 +0000" channel="z27">
-    <title>Dinosaurios</title>
-    <sub-title>Monstruo debajo de la cama</sub-title>
-    <desc>Earl deja a Peque quedarse despierto para ver una película de monstruos, pero después no puede dormir, y tampoco deja dormir a Fran ni a Earl por un monstruo debajo de su cama. Fran y Earl se marchan a un motel y dejan a los niños cuidar del pequeño, pero Charlene y Robbie des...</desc>
-    <category>Serie</category>
-  </programme>
   <programme start="20261201121000 +0000" stop="20261201125500 +0000" channel="z19">
     <title lang="es">FBI • Pájaros verdes</title>
     <desc lang="es">Pájaros verdes | Después de que ocho personas mueren envenenadas en un deli de la Ciudad de Nueva York, los agentes especiales Maggie Bell y OA Zidan rastrean el crimen a una causa insólita y llevan a cabo operaciones encubiertas para impedir más ataques.</desc>
-  </programme>
-  <programme start="20261201121314 +0000" stop="20261201140859 +0000" channel="z21">
-    <title>Mufasa: El rey león</title>
-    <desc>Mufasa era un cachorro huérfano, perdido y solo hasta que conoce a un simpático león llamado Taka, heredero de un linaje real. Este encuentro casual pone en marcha un viaje de un extraordinario grupo de inadaptados que buscan su destino.</desc>
-    <category>Aventura</category>
   </programme>
   <programme start="20261201122500 +0000" stop="20261201124500 +0000" channel="z18">
     <title lang="es">Centro de crisis 911 • Apreciación en acción</title>
@@ -529,23 +492,6 @@
     <title lang="es">Ghosts • ¡Hola</title>
     <desc lang="es">¡Hola | Cuando Sam piensa que está loca porque sigue viendo fantasmas en Woodstone Mansion, trata de no hacerles caso, lo que hace que ellos se empecinen más en hacer que ella reconozca que son reales.</desc>
   </programme>
-  <programme start="20261201123022 +0000" stop="20261201130000 +0000" channel="z25">
-    <title>El Chapulín Colorado</title>
-    <sub-title>Búsqueda del enfermo</sub-title>
-    <category>Serie</category>
-  </programme>
-  <programme start="20261201123146 +0000" stop="20261201130156 +0000" channel="z22">
-    <title>Los Imaginadores</title>
-    <sub-title>Imagination Movers_S01E26_Rockabye Rich</sub-title>
-    <desc>Rich is really tired because he hasn't been sleeping at night. The Movers give him warm milk, a fluffy pillow, and Freddy-bear, but Rich still has trouble falling asleep.</desc>
-    <category>Serie</category>
-  </programme>
-  <programme start="20261201123151 +0000" stop="20261201130104 +0000" channel="z27">
-    <title>La Niñera</title>
-    <sub-title>El espectáculo del solista</sub-title>
-    <desc>Fran consigue una cita con el hermoso nuevo Cantor en su Templo y se lo lleva a Maxwell, donde el Cantor es aprovechado para la nueva producción de Broadway protagonizada por Burt Bacharach, provocando que el Cantor abandone el templo por una carrera en Broadway. La pregunta:...</desc>
-    <category>Serie</category>
-  </programme>
   <programme start="20261201124500 +0000" stop="20261201133000 +0000" channel="z18">
     <title lang="es">Accidente, suicidio, o asesinato • Tumba ardiente</title>
     <desc lang="es">Tumba ardiente | Un joven esposo muere en un accidente automovilístico, los investigadores creen que su muerte fue solo un trágico accidente.</desc>
@@ -554,72 +500,17 @@
     <title lang="es">St. Denis Medical • Bienvenidos al St. Denis</title>
     <desc lang="es">Bienvenidos al St. Denis | Alex está dividida entre la obra de teatro escolar de su hija y una situación en la que deben intervenir todos en el Departamento de Emergencias. Joyce gasta los fondos limitados del hospital en una sofisticada máquina de mamografía. El primer día de Matt como enfermero no va como esperaba.</desc>
   </programme>
-  <programme start="20261201125058 +0000" stop="20261201144618 +0000" channel="z23">
-    <title>Creed III</title>
-    <desc>Adonis Creed ya ha llegado a la cima de su carrera y no tiene nada más que demostrar en el mundo del boxeo. Convertido en un ídolo de este boxeo pasa sus días rodeado de su familia y seres queridos. Sin embargo, todo cambiará cuando regrese un fantasma de su infancia. Su amigo...</desc>
-    <category>Drama</category>
-  </programme>
   <programme start="20261201125500 +0000" stop="20261201134000 +0000" channel="z19">
     <title lang="es">FBI: International • Alguien que ella conocía</title>
     <desc lang="es">Alguien que ella conocía | El equipo se apresura a encontrar a una adolescente estadounidense secuestrada en Australia mientras corre el reloj en la reasignación de Forrester.</desc>
-  </programme>
-  <programme start="20261201125727 +0000" stop="20261201145257 +0000" channel="z20">
-    <title>Red Social</title>
-    <desc>Durante una noche de otoño de 2003, el genio de la programación de computación de la Universidad de Harvard, Mark Zuckerberg, se sienta en su computadora y comienza a trabajar en una nueva idea: una red social global. A sólo seis años y 500 millones de amigos más tarde, Mark e...</desc>
-    <category>Drama</category>
-  </programme>
-  <programme start="20261201130000 +0000" stop="20261201133015 +0000" channel="z25">
-    <title>Dinosaurios</title>
-    <sub-title>Monstruo debajo de la cama</sub-title>
-    <desc>Earl deja a Peque quedarse despierto para ver una película de monstruos, pero después no puede dormir, y tampoco deja dormir a Fran ni a Earl por un monstruo debajo de su cama. Fran y Earl se marchan a un motel y dejan a los niños cuidar del pequeño, pero Charlene y Robbie des...</desc>
-    <category>Serie</category>
-  </programme>
-  <programme start="20261201130104 +0000" stop="20261201133044 +0000" channel="z27">
-    <title>El Chapulín Colorado</title>
-    <sub-title>Búsqueda del enfermo</sub-title>
-    <category>Serie</category>
-  </programme>
-  <programme start="20261201130141 +0000" stop="20261201134638 +0000" channel="z24">
-    <title>Dr. House</title>
-    <sub-title>Bobo</sub-title>
-    <desc>House se enfrenta al caso de un prodigio musical con daños en el cerebro. Mientras, el resto del equipo de médicos del Princeton está seriamente preocupado por todo lo que rodea a la salud de House. Pero luego descubriran que lo que House planeaba era que le pusieran un aparat...</desc>
-    <category>Serie</category>
-  </programme>
-  <programme start="20261201130156 +0000" stop="20261201133055 +0000" channel="z22">
-    <title>Es Pony</title>
-    <sub-title>Episodio 9</sub-title>
-    <desc>Everything goes wrong for Annie on Pighog Day; Annie's struggle to believe that Pony's friend is a fly puts her own friend, Gerry, in jeopardy.</desc>
-    <category>Serie</category>
   </programme>
   <programme start="20261201131500 +0000" stop="20261201134000 +0000" channel="z17">
     <title lang="es">St. Denis Medical • Una vida personal muy estable</title>
     <desc lang="es">Una vida personal muy estable | La creencia de Joyce de que la vida personal debe mantenerse fuera del lugar de trabajo se pone a prueba por una noticia inesperada. Ron cree que una paciente está enamorada de él. Bruce intenta demostrar el valor de su importante trabajo.</desc>
   </programme>
-  <programme start="20261201132116 +0000" stop="20261201154218 +0000" channel="z26">
-    <title>El Día de la Independencia</title>
-    <desc>El 2 de julio, mothership extranjero gigantesco entra en la órbita alrededor de la Tierra y despliega varias docenas de naves espaciales del 'destructor' en forma de platillo que rápidamente ponen la basura a ciudades principales alrededor del planeta. El 3 de julio, los Estad...</desc>
-    <category>Acción</category>
-  </programme>
   <programme start="20261201133000 +0000" stop="20261201141500 +0000" channel="z18">
     <title lang="es">Accidente, suicidio, o asesinato • El pez gordo</title>
     <desc lang="es">El pez gordo | Una fiesta nocturna en la casa de un famoso jugador de baloncesto se vuelve mortal. Luego, una curiosa red de mentiras lleva a los detectives por un camino difícil hacia la verdad, hasta poder encontrar justicia para la víctima.</desc>
-  </programme>
-  <programme start="20261201133015 +0000" stop="20261201140025 +0000" channel="z25">
-    <title>ALF</title>
-    <sub-title>En busca de Suertudo</sub-title>
-    <desc>Lucky is missing and the evidence suggests that ALF ate Lucky, although he claims to be innocent.</desc>
-    <category>Serie</category>
-  </programme>
-  <programme start="20261201133044 +0000" stop="20261201140011 +0000" channel="z27">
-    <title>ALF</title>
-    <sub-title>En busca de Suertudo</sub-title>
-    <desc>Lucky is missing and the evidence suggests that ALF ate Lucky, although he claims to be innocent.</desc>
-    <category>Serie</category>
-  </programme>
-  <programme start="20261201133055 +0000" stop="20261201140044 +0000" channel="z22">
-    <title>El Chapulín Colorado</title>
-    <sub-title>Una momia bastante egipcia</sub-title>
-    <category>Serie</category>
   </programme>
   <programme start="20261201134000 +0000" stop="20261201140500 +0000" channel="z17">
     <title lang="es">Brooklyn Nine-Nine • Navidad</title>
@@ -629,42 +520,13 @@
     <title lang="es">FBI: International • Destellos y fantasmas</title>
     <desc lang="es">Destellos y fantasmas | El equipo de asuntos internacionales y Smitty se encuentran con Jaeger en Berlín. Todos se ponen a trabajar en un caso relacionado con un estadounidense no identificado que mató a un anciano alemán que parece haber sido un agente secreto de la despiadada Stasi en Alemania Oriental durante la Guerra Fría.</desc>
   </programme>
-  <programme start="20261201134638 +0000" stop="20261201143040 +0000" channel="z24">
-    <title>Anatomía según Grey</title>
-    <sub-title>Desearía que estuvieras aquí</sub-title>
-    <desc>Bailey y la nueva cirujana de pediatría del Seattle Grace, la Dra. Arizona Robbins, intentan salvar la vida de un joven muy querido.</desc>
-    <category>Serie</category>
-  </programme>
   <programme start="20261201165500 +0300" stop="20261201183000 +0300" channel="z16">
     <title lang="es">La pantera rosa</title>
     <desc lang="es">Cuando el entrenador de un equipo de fútbol es asesinado en un estadio, su valioso anillo con el diamante Pantera Rosa es robado. El ambicioso Director Dreyfus asignará el caso al torpe Clouseau para que lo resuelva, nombrándole al mismo tiempo inspector. Sin embargo, su verdadera intención es distraer a la prensa mientras trata de resolver el mismo el caso.</desc>
   </programme>
-  <programme start="20261201140011 +0000" stop="20261201143157 +0000" channel="z27">
-    <title>Malcolm el de en Medio</title>
-    <sub-title>El vestido rojo</sub-title>
-    <desc>Es el aniversario de boda de Hal y Lois, la cita es en un lujoso restaurant con todos los detalles de una cena inolvidable, excepto por una cosa... Lois encuentra su vestido rojo (por el cual trabajó mucho para comprarselo) completamente quemado y metido en el inodoro, el deli...</desc>
-    <category>Serie</category>
-  </programme>
-  <programme start="20261201140025 +0000" stop="20261201143136 +0000" channel="z25">
-    <title>El Zorro</title>
-    <sub-title>El sargento se enfurece</sub-title>
-    <desc>Una epidemia de sarampión azota a Los Ángeles dejando a muchas personas en cuarentena. Cuando un precioso cáliz llega al pueblo, el ayudante del cura intentará robarlo.</desc>
-    <category>Serie</category>
-  </programme>
-  <programme start="20261201140044 +0000" stop="20261201143138 +0000" channel="z22">
-    <title>ALF</title>
-    <sub-title>El apostador</sub-title>
-    <desc>ALF discovers the alluring world of horse racing thanks to Kate's mom who bets on them. When the concept of a bookie is explained to ALF, he gets the bright idea of getting the Tanners some money through betting.</desc>
-    <category>Serie</category>
-  </programme>
   <programme start="20261201140500 +0000" stop="20261201143000 +0000" channel="z17">
     <title lang="es">Brooklyn Nine-Nine • El ladrón de Pontiacs</title>
     <desc lang="es">El ladrón de Pontiacs | Jake convence a Rosa de hacer un pacto con un criminal para atrapar a un ladrón de autos, mientras Charles hace un torpe retorno a la comisaría y Holt intenta deshacerse de dos cachorritos.</desc>
-  </programme>
-  <programme start="20261201140859 +0000" stop="20261201155017 +0000" channel="z21">
-    <title>Son Como Niños</title>
-    <desc>Después de muchos años, su antiguo entrenador de basquet muere y cinco amigos deciden pasar un fin de semana, ahora con sus respectivas familias, en la casa de  antaño donde celebraron, el campeonato.</desc>
-    <category>Comedia</category>
   </programme>
   <programme start="20261201141500 +0000" stop="20261201150000 +0000" channel="z18">
     <title lang="es">Parejas asesinas • Antoinette Martínez y Cameo Clines</title>
@@ -678,63 +540,13 @@
     <title lang="es">Brooklyn Nine-Nine • La apuesta</title>
     <desc lang="es">La apuesta | Cuando Charles recibe la Medalla al Valor, Holt organiza una celebración para él, mientras que Amy se ve forzada a tener una ridícula cita con Jake luego de perder la apuesta que ambos tenían desde hacía mucho tiempo.</desc>
   </programme>
-  <programme start="20261201143040 +0000" stop="20261201145946 +0000" channel="z24">
-    <title>Tacaños extremos</title>
-    <sub-title>Episodio 11</sub-title>
-    <desc>With their wedding only days away, frugal couple Anne Marie and Peter save a fortune by dumpster diving for decorations. NYC Bartender Anthony looks for an apartment and refuses to spend anywhere near the rent of pricey New York apar</desc>
-    <category>Serie</category>
-  </programme>
-  <programme start="20261201143136 +0000" stop="20261201145948 +0000" channel="z25">
-    <title>La Niñera</title>
-    <sub-title>El espectáculo del solista</sub-title>
-    <desc>Fran consigue una cita con el hermoso nuevo Cantor en su Templo y se lo lleva a Maxwell, donde el Cantor es aprovechado para la nueva producción de Broadway protagonizada por Burt Bacharach, provocando que el Cantor abandone el templo por una carrera en Broadway. La pregunta:...</desc>
-    <category>Serie</category>
-  </programme>
-  <programme start="20261201143138 +0000" stop="20261201150053 +0000" channel="z22">
-    <title>Dinosaurios</title>
-    <sub-title>Desafío Familiar</sub-title>
-    <desc>Un enorme nivel de azúcar hace que Baby rebote en las paredes, y así es como consigue un misterioso golpe que se transforma en un majestuoso cuerno dorado. Resulta que el cuerno es el signo del líder profetizado de los dinosaurios, por lo que Baby se convierte en el rey... lo...</desc>
-    <category>Serie</category>
-  </programme>
-  <programme start="20261201143157 +0000" stop="20261201150109 +0000" channel="z27">
-    <title>Friends</title>
-    <sub-title>El de la jalea</sub-title>
-    <desc>Después de separarse de Richard, Monica dedica el tiempo libre a preparar mermelada y considera la posibilidad de inseminarse artificialmente.</desc>
-    <category>Serie</category>
-  </programme>
-  <programme start="20261201144618 +0000" stop="20261201162032 +0000" channel="z23">
-    <title>Rocky IV</title>
-    <desc>Nuevas aventuras tanto personales como deportivas del boxeador Rocky Balboa, que en esta ocasión debe enfrentarse a un duro y frío boxeador soviético, llamado Ivan Drago.</desc>
-    <category>Drama</category>
-  </programme>
-  <programme start="20261201145257 +0000" stop="20261201162322 +0000" channel="z20">
-    <title>Mi novia Polly</title>
-    <desc>Reuben Feffer es un hombre meticuloso cuya vida cambia drásticamente cuando se encuentra con su antiguo amor, Polly Prince. Entre sus diferencias y excentricidades, Reuben se embarca en un viaje caótico hacia el amor y la autoaceptación, donde aprenderá que a veces lo inespera...</desc>
-    <category>Comedia</category>
-  </programme>
   <programme start="20261201145500 +0000" stop="20261201152000 +0000" channel="z17">
     <title lang="es">Brooklyn Nine-Nine • El halcón de ébano</title>
     <desc lang="es">El halcón de ébano | Jake empieza a tener dudas acerca de enviar a Terry en una misión encubierta; Rosa y Amy intentan ayudar a Gina luego de que ésta sufre un robo.</desc>
   </programme>
-  <programme start="20261201145948 +0000" stop="20261201162855 +0000" channel="z25">
-    <title>Austin Powers: El Agente Internacional del Misterio</title>
-    <desc>Primera aventura de Austin Powers (Mike Myers), un peculiar y atractivo espía de los años sesenta, cuyo principal enemigo es el doctor Maligno (interpretado también por Myers). Tras ser ambos sometidos a un proceso de congelación, se despiertan treinta años después en una soci...</desc>
-    <category>Comedia</category>
-  </programme>
   <programme start="20261201150000 +0000" stop="20261201154500 +0000" channel="z18">
     <title lang="es">Parejas asesinas • Teresa Lewis y Matthew Shallenberger</title>
     <desc lang="es">Teresa Lewis y Matthew Shallenberger | Cuando un esposo y su hijo adulto son asesinados durante una violenta invasión de la casa, la búsqueda de los asesinos expone un romance ilícito y una traición familiar que nadie vio venir.</desc>
-  </programme>
-  <programme start="20261201150053 +0000" stop="20261201153102 +0000" channel="z22">
-    <title>El Zorro</title>
-    <sub-title>Tesoro para el rey</sub-title>
-    <category>Serie</category>
-  </programme>
-  <programme start="20261201150109 +0000" stop="20261201153000 +0000" channel="z27">
-    <title>El Chavo</title>
-    <sub-title>El viejo del costal - parte 1</sub-title>
-    <desc>Doña Florinda reprende a Quico diciendo que los niños desobedientes son llevados por el ropavejero. Al mismo tiempo, Don Ramón comienza a trabajar vendiendo cosas viejas y los niños piensan que él vino a llevar a Quico.</desc>
-    <category>Serie</category>
   </programme>
   <programme start="20261201151000 +0000" stop="20261201160000 +0000" channel="z19">
     <title lang="es">Apolo bajo fuego</title>
@@ -744,26 +556,9 @@
     <title lang="es">Brooklyn Nine-Nine • Operación ala rota</title>
     <desc lang="es">Operación ala rota | Jake se siente herido cuando Amy le dice que está pensando en dejar la comisaría, mientras Terry ayuda a Holt a reorganizar la comisaría para hacer a todos más productivos.</desc>
   </programme>
-  <programme start="20261201153000 +0000" stop="20261201155958 +0000" channel="z27">
-    <title>Los Simpson</title>
-    <sub-title>Nuestro Mejor Amigo</sub-title>
-    <desc>Cuando Ayudante de Santa tiene el estómago torcido, los Simpson se sacrifican para poder pagar la operación que le salva la vida. Pero cuando la actitud de la familia cambia por los sacrificios el perro se escapa y se convierte en uno de los perros de combate de Burns.</desc>
-    <category>Serie</category>
-  </programme>
   <programme start="20261201183000 +0300" stop="20261201200000 +0300" channel="z16">
     <title lang="es">La Pantera Rosa 2</title>
     <desc lang="es">Secuela de "La pantera rosa", de 2006. el Inspector Jacques Clouseau forma un equipo de detectives internacionales tan torpes como él. Su misión: capturar a un ladrón especializado en el robo de objetos históricos, que viaja por todo el mundo.</desc>
-  </programme>
-  <programme start="20261201153102 +0000" stop="20261201155942 +0000" channel="z22">
-    <title>El Chavo</title>
-    <sub-title>El cumpleaños fúnebre de Don Ramón</sub-title>
-    <desc>Don Ramón no se está sintiendo bien. Y la situación empeora cuando cree que todos los vecinos están armando alguna cosa contra él. Por eso, le pide ayuda al Chavo para descubrir lo que está aconteciendo.</desc>
-    <category>Serie</category>
-  </programme>
-  <programme start="20261201154218 +0000" stop="20261201173751 +0000" channel="z26">
-    <title>Bumblebee</title>
-    <desc>Sexta entrega de la saga 'Transformers', esta vez centrada en el "hermano pequeño" de los Autobots, Bumblebee. Tratando de escapar, en el año 1987, Bumblebee encuentra refugio en un depósito de chatarra en una pequeña ciudad en la costa Californiana. Charlie (Hailee Steinfeld)...</desc>
-    <category>Acción</category>
   </programme>
   <programme start="20261201154500 +0000" stop="20261201163000 +0000" channel="z18">
     <title lang="es">Parejas asesinas • Charles Chumbler y Michael Kariakis</title>
@@ -772,21 +567,6 @@
   <programme start="20261201154500 +0000" stop="20261201161000 +0000" channel="z17">
     <title lang="es">Brooklyn Nine-Nine • La fiesta</title>
     <desc lang="es">La fiesta | Los oficiales de la comisaría van a la casa de Holt a celebrar su cumpleaños, pero acaban dándole una mala impresión a su marido.</desc>
-  </programme>
-  <programme start="20261201155017 +0000" stop="20261201174543 +0000" channel="z21">
-    <title>E.T. El Extraterrestre</title>
-    <desc>Obra maestra del cine que ha cautivado a audiencias de todas las edades desde su lanzamiento en 1982. Dirigida por Steven Spielberg, esta película narra la emotiva historia de la amistad entre un niño llamado Elliott y un adorable extraterrestre perdido en la Tierra. Con una c...</desc>
-    <category>Aventura</category>
-  </programme>
-  <programme start="20261201155942 +0000" stop="20261201175240 +0000" channel="z22">
-    <title>Barbie</title>
-    <desc>Una muñeca que vive en 'Barbieland' es expulsada al mundo real por no ser lo suficientemente perfecta. Basada en la popular muñeca Barbie.</desc>
-    <category>Comedia</category>
-  </programme>
-  <programme start="20261201155958 +0000" stop="20261201174536 +0000" channel="z27">
-    <title>¡Marcianos al ataque!</title>
-    <desc>Parodia de los filmes de ciencia ficción de los años 50. Unos platillos volantes procedentes de Marte sobrevuelan todas las capitales del mundo. La población, aterrada, espera conocer sus intenciones. Al presidente de los Estados Unidos, su asesor científico le asegura que ser...</desc>
-    <category>Comedia</category>
   </programme>
   <programme start="20261201160000 +0000" stop="20261201165500 +0000" channel="z19">
     <title lang="es">Apples Never Fall • Brooke</title>
@@ -801,11 +581,6 @@
     <desc>Durante una misión a Marte de la nave tripulada Ares III, una fuerte tormenta se desata dando por desaparecido y muerto al astronauta Mark Watney (Matt Damon), sus compañeros toman la decisión de irse pero él ha sobrevivido. Está solo y sin apenas recursos en el planeta. Con m...</desc>
     <category>Ciencia ficción</category>
   </programme>
-  <programme start="20261201162322 +0000" stop="20261201181244 +0000" channel="z20">
-    <title>La Increíble Vida de Walter Mitty</title>
-    <desc>Walter Mitty, editor fotográfico de la revista Life, lleva toda una vida evadiendo el aburrimiento cotidiano mediante pequeñas "vacaciones mentales", durante las cuales sueña que protagoniza fantásticas aventuras imaginarias. Sin embargo, una misteriosa mujer lo conduce a una...</desc>
-    <category>Aventura</category>
-  </programme>
   <programme start="20261201162855 +0000" stop="20261201192738 +0000" channel="z25">
     <title>¿Conoces a Joe Black?</title>
     <desc>William Parrish, es un poderoso y meticuloso magnate cuya vida se ve alterada por la llegada de un enigmático joven llamado Joe Black que se enamora de su hija. Se trata, en realidad, de la personificación de la muerte, con una misión que cumplir en dicho hogar...</desc>
@@ -819,7 +594,7 @@
     <title lang="es">Parks and Recreation • Emergencia</title>
     <desc lang="es">Emergencia | Leslie y Ben organizan una cena de gala con el fin de recaudar dinero para su parque, pero sus planes se frustran cuando se convoca un simulacro de emergencia en toda la ciudad. Mientras tanto, Andy se prepara para hacer su examen de la Academia de Policía y Ron remplaza a Leslie en el programa 'Pawnee Today'.</desc>
   </programme>
-  <programme start="20261201164312 +0000" stop="20261201184333 +0000" channel="z24">
+  <programme start="20261201164807 +0000" stop="20261201184333 +0000" channel="z24">
     <title>Operación Valquiria</title>
     <desc>Herido en África durante la Segunda Guerra Mundial, el nazi Cnel Claus von Stauffenberg vuelve a su Alemania natal y se afilia a la Resistencia en un plan audaz de crear a un gobierno de la oposición y matar a Adolf Hitler. Cuando los acontecimientos se despliegan de modo que...</desc>
     <category>Drama</category>
