@@ -104,7 +104,7 @@
     <title lang="es">The Office • Concurso de adelgazamiento - Parte 2</title>
     <desc lang="es">Concurso de adelgazamiento - Parte 2 | Los empleados de la sucursal de Scranton de Dunder Mifflin se obsesionan con el peso debido a las iniciativas corporativas para adelgazar. Michael quiere ser amigo de Holly. Jim extraña a Pam, que está fuera, en la escuela de Arte.</desc>
   </programme>
-  <programme start="20261130214000 +0300" stop="20261130235500 +0300" channel="z16">
+  <programme start="20261130214000 -0300" stop="20261130235500 -0300" channel="z16">
     <title lang="es">Rápidos y furiosos: Hobbs &amp; Shaw</title>
     <desc lang="es">El abogado Luke Hobbs y el marginado Deckard Shaw forman una alianza improbable cuando un villano cibernético amenaza el futuro de la humanidad.</desc>
   </programme>
@@ -156,7 +156,7 @@
     <title lang="es">The Good Place • El libro de los Dougs</title>
     <desc lang="es">El libro de los Dougs | Michael choca contra una pared mientras busca solucionar un gran problema. Jason no sabe qué hacer con sus dilemas sentimentales, y Chidi trata de alegrar a Eleanor.</desc>
   </programme>
-  <programme start="20261130235500 +0300" stop="20261201015000 +0300" channel="z16">
+  <programme start="20261130235500 -0300" stop="20261201015000 -0300" channel="z16">
     <title lang="es">Sr. y Sra. Smith</title>
     <desc lang="es">John y Jane Smith son una pareja suburbana común y corriente con una vida de casados anodina. Pero ambos ocultan algo que el otro mataría por saber: el señor y la señora Smith son en realidad asesinos sofisticados e infalibles que cobran fortunas y trabajan para organizaciones rivales. Entonces descubren una nueva fuente de emoción en su matrimonio cuando los contratan para matarse mutuamente, y ahí es cuando comienza la diversión. Ponen en funcionamiento sus extraordinarias habilidades y someten a su matrimonio a la prueba más exigente.</desc>
   </programme>
@@ -200,7 +200,7 @@
     <title lang="es">Brooklyn Nine-Nine • El halcón de ébano</title>
     <desc lang="es">El halcón de ébano | Jake empieza a tener dudas acerca de enviar a Terry en una misión encubierta; Rosa y Amy intentan ayudar a Gina luego de que ésta sufre un robo.</desc>
   </programme>
-  <programme start="20261201015000 +0300" stop="20261201041500 +0300" channel="z16">
+  <programme start="20261201015000 -0300" stop="20261201041500 -0300" channel="z16">
     <title lang="es">Hombre en llamas</title>
     <desc lang="es">John Creasy, un antiguo agente de la CIA y que ha renunciado a su vida anterior, es contratado en México por su mejor amigo para hacer de guardaespaldas de una niña de nueve años de edad. Creasy soporta a regañadientes a la precoz niña y sus irritantes preguntas sobre él y su vida. Pero poco a poco, vence su resistencia y éste se abre a ella. Cuando la niña es secuestrada y a pesar de resultar gravemente herido en el momento del secuestro, Creasy jura matar a cualquiera que esté involucrado en el secuestro de la pequeña. Y nadie va a poder pararle.</desc>
   </programme>
@@ -248,7 +248,7 @@
     <title lang="es">FBI: International • Indefendible</title>
     <desc lang="es">Indefendible | El equipo investiga la muerte de un abogado estadounidense que trabaja en Budapest, Hungría, después de que lo matara un coche bomba.</desc>
   </programme>
-  <programme start="20261201041500 +0300" stop="20261201054500 +0300" channel="z16">
+  <programme start="20261201041500 -0300" stop="20261201054500 -0300" channel="z16">
     <title lang="es">Hotel Transilvania 4: Transformanía</title>
     <desc lang="es">Al sentirse que no pertenece en el hotel lleno de monstruos, Johnny se cruza con Van Helsing y su nuevo invento, el "Rayo Monstruificante", permitiendo que Johnny se convierta en un monstruo, pero con la consecuencia de que Drácula y sus amigos monstruosos se transforman en humanos.</desc>
   </programme>
@@ -284,7 +284,7 @@
     <title lang="es">Apples Never Fall • Los Delaney</title>
     <desc lang="es">Los Delaney | La familia Delaney parece feliz, pero Joy desaparece, obligando a sus cuatro hijos adultos a enfrentarse al matrimonio de sus padres y a su pasado.</desc>
   </programme>
-  <programme start="20261201054500 +0300" stop="20261201074500 +0300" channel="z16">
+  <programme start="20261201054500 -0300" stop="20261201074500 -0300" channel="z16">
     <title lang="es">Spider-Man: Un nuevo universo</title>
     <desc lang="es">El adolescente Miles Morales se convierte en el Hombre Araña de su realidad, cruzándose en su camino con cinco contrapartes de otras dimensiones para detener una amenaza de todas las realidades.</desc>
   </programme>
@@ -328,7 +328,7 @@
     <title lang="es">Superstore • Día del comerciante local</title>
     <desc lang="es">Día del comerciante local | Cuando algunos pequeños negocios locales se ubican dentro de Cloud 9, Glenn intenta ayudar a su esposa, Jerusha a vender sus tejidos de punto de cruz.</desc>
   </programme>
-  <programme start="20261201074500 +0300" stop="20261201100000 +0300" channel="z16">
+  <programme start="20261201074500 -0300" stop="20261201100000 -0300" channel="z16">
     <title lang="es">Spider-Man: Lejos de casa</title>
     <desc lang="es">Peter Parker decide unirse a sus mejores amigos Ned, MJ y el resto de la pandilla en unas vacaciones europeas. Sin embargo, el plan de Peter de dejar atrás a los súper heroicos durante unas semanas se descarta rápidamente cuando acepta ayudar a Nick Fury a descubrir el misterio de varios ataques de criaturas elementales. Spider-Man y Mysterio unen fuerzas para luchar contra los estragos desatados en todo el continente, pero no todo es lo que parece.</desc>
   </programme>
@@ -372,7 +372,7 @@
     <title lang="es">Crímenes en Nueva York • El crimen casi perfecto</title>
     <desc lang="es">El crimen casi perfecto | La millonaria banquera y madre de dos hijos Shele Covlin lo tenía todo, hasta que resbaló y cayó fatalmente en su bañera del Upper West Side. Sin embargo, días después de su entierro, aparece información y la policía de Nueva York se da cuenta de que podría no tratarse de un accidente.</desc>
   </programme>
-  <programme start="20261201100000 +0300" stop="20261201123000 +0300" channel="z16">
+  <programme start="20261201100000 -0300" stop="20261201123000 -0300" channel="z16">
     <title lang="es">Spider-Man: Sin camino a casa</title>
     <desc lang="es">La identidad secreta de Peter Parker se revela al mundo entero. Desesperado por ayuda, Peter recurre al Doctor Strange para hacer que el mundo olvide que él es Spider-Man. Pero el hechizo sale terriblemente mal y destroza el multiverso, haciendo que villanos de mundos paralelos aparezcan para destruir el planeta.</desc>
   </programme>
@@ -416,7 +416,7 @@
     <title lang="es">House M.D • 97 segundos</title>
     <desc lang="es">97 segundos | Los candidatos son dos grupos de cinco mujeres y cinco hombres que compiten por diagnosticar y tratar a un hombre confinado a una silla de ruedas. Entretanto, House experimenta consigo mismo para averiguar qué pasa después de la muerte.</desc>
   </programme>
-  <programme start="20261201123000 +0300" stop="20261201142500 +0300" channel="z16">
+  <programme start="20261201123000 -0300" stop="20261201142500 -0300" channel="z16">
     <title lang="es">El hombre de Toronto</title>
     <desc lang="es">Un caso de identidad equivocada obliga a un empresario inepto a colaborar con el asesino conocido como el «Hombre de Toronto» para sobrevivir.</desc>
   </programme>
@@ -452,7 +452,7 @@
     <title lang="es">Monk • El Sr. Monk es alguien más</title>
     <desc lang="es">El Sr. Monk es alguien más | Monk se hace pasar por un hombre muerto en un esfuerzo por descubrir la trama de un asesinato. Reed Diamond, Kelly Carlson, Vincent Curatola, Tim Bagley and Eric Balfour como estrellas invitadas.</desc>
   </programme>
-  <programme start="20261201142500 +0300" stop="20261201154500 +0300" channel="z16">
+  <programme start="20261201142500 -0300" stop="20261201154500 -0300" channel="z16">
     <title lang="es">El cadáver de la novia</title>
     <desc lang="es">Víctor está a punto de casarse con Victoria. Una noche, en el bosque, el joven termina por accidente comprometido con el cadáver de una novia mientras practicaba sus votos matrimoniales. Mientras él intenta regresar al lado de su amor, ella lo espera en el mundo de los vivos, donde un rico recién llegado intenta tomar su lugar.</desc>
   </programme>
@@ -484,7 +484,7 @@
     <title lang="es">Accidente, suicidio, o asesinato • Tumba ardiente</title>
     <desc lang="es">Tumba ardiente | Un joven esposo muere en un accidente automovilístico, los investigadores creen que su muerte fue solo un trágico accidente.</desc>
   </programme>
-  <programme start="20261201154500 +0300" stop="20261201173000 +0300" channel="z16">
+  <programme start="20261201154500 -0300" stop="20261201173000 -0300" channel="z16">
     <title lang="es">Assassin's Creed</title>
     <desc lang="es">Gracias a una tecnología revolucionaria que permite el acceso a los recuerdos genéticos, Callum Lynch revive las aventuras de Aguilar, un antepasado suyo que vivió en la España del siglo XV. Así descubre que es descendiente de una misteriosa organización secreta, los Asesinos, y que posee las habilidades y los conocimientos necesarios para enfrentarse a la poderosa y temible organización de los Templarios en la época actual.</desc>
   </programme>
@@ -524,7 +524,7 @@
     <title lang="es">FBI: International • Indefendible</title>
     <desc lang="es">Indefendible | El equipo investiga la muerte de un abogado estadounidense que trabaja en Budapest, Hungría, después de que lo matara un coche bomba.</desc>
   </programme>
-  <programme start="20261201173000 +0300" stop="20261201180000 +0300" channel="z16">
+  <programme start="20261201173000 -0300" stop="20261201180000 -0300" channel="z16">
     <title lang="es">Hollywood on Set • Hasta pronto, Christopher Robin; Feliz día de tu muerte; Tan distinto como yo</title>
     <desc lang="es">Hasta pronto, Christopher Robin; Feliz día de tu muerte; Tan distinto como yo | Imágenes del rodaje de "Adiós, Christopher Robin", "Feliz cumpleaños" y "Todos somos iguales".</desc>
   </programme>
@@ -540,7 +540,7 @@
     <title lang="es">Parejas asesinas • Teresa Lewis y Matthew Shallenberger</title>
     <desc lang="es">Teresa Lewis y Matthew Shallenberger | Cuando un esposo y su hijo adulto son asesinados durante una violenta invasión de la casa, la búsqueda de los asesinos expone un romance ilícito y una traición familiar que nadie vio venir.</desc>
   </programme>
-  <programme start="20261201180000 +0300" stop="20261201195500 +0300" channel="z16">
+  <programme start="20261201180000 -0300" stop="20261201195500 -0300" channel="z16">
     <title lang="es">¡Hombre al agua</title>
     <desc lang="es">Un dueño de yate rico y malcriado es arrojado por la borda y se convierte en el objetivo de venganza de su empleada maltratada, una madre soltera. Una nueva versión de la comedia de 1987.</desc>
   </programme>
@@ -568,16 +568,6 @@
     <title lang="es">Parks and Recreation • La decisión de Ann</title>
     <desc lang="es">La decisión de Ann | Después de una serie de relaciones fallidas, Ann toma una decisión. Ben le pide a Tom, Chris y Ron que lo ayuden a seleccionar un servicio de catering para la boda. April tiene que completar una de las tareas de Leslie.</desc>
   </programme>
-  <programme start="20261201162032 +0000" stop="20261201185119 +0000" channel="z23">
-    <title>Misión Rescate</title>
-    <desc>Durante una misión a Marte de la nave tripulada Ares III, una fuerte tormenta se desata dando por desaparecido y muerto al astronauta Mark Watney (Matt Damon), sus compañeros toman la decisión de irse pero él ha sobrevivido. Está solo y sin apenas recursos en el planeta. Con m...</desc>
-    <category>Ciencia ficción</category>
-  </programme>
-  <programme start="20261201162855 +0000" stop="20261201192738 +0000" channel="z25">
-    <title>¿Conoces a Joe Black?</title>
-    <desc>William Parrish, es un poderoso y meticuloso magnate cuya vida se ve alterada por la llegada de un enigmático joven llamado Joe Black que se enamora de su hija. Se trata, en realidad, de la personificación de la muerte, con una misión que cumplir en dicho hogar...</desc>
-    <category>Fantasía</category>
-  </programme>
   <programme start="20261201163000 +0000" stop="20261201171500 +0000" channel="z18">
     <title lang="es">Parejas asesinas • Liz Rogan y Tony DePuisaye-Greene</title>
     <desc lang="es">Liz Rogan y Tony DePuisaye-Greene | Una serie que presenta relaciones cuya pasión acaba llevando a la manipulación y al asesinato. Recreaciones, testimonios y relatos ilustrarán algunos de los crímenes cometidos por parejas que llevaron al extremo el amor para convertirse en cómplices. En este episodio, se presenta a una pareja descrita por la policía como en una relación de Bonnie y Clyde no solo robó a un hombre sino que también le quitó la vida.</desc>
@@ -586,12 +576,7 @@
     <title lang="es">Parks and Recreation • Emergencia</title>
     <desc lang="es">Emergencia | Leslie y Ben organizan una cena de gala con el fin de recaudar dinero para su parque, pero sus planes se frustran cuando se convoca un simulacro de emergencia en toda la ciudad. Mientras tanto, Andy se prepara para hacer su examen de la Academia de Policía y Ron remplaza a Leslie en el programa 'Pawnee Today'.</desc>
   </programme>
-  <programme start="20261201164807 +0000" stop="20261201184333 +0000" channel="z24">
-    <title>Operación Valquiria</title>
-    <desc>Herido en África durante la Segunda Guerra Mundial, el nazi Cnel Claus von Stauffenberg vuelve a su Alemania natal y se afilia a la Resistencia en un plan audaz de crear a un gobierno de la oposición y matar a Adolf Hitler. Cuando los acontecimientos se despliegan de modo que...</desc>
-    <category>Drama</category>
-  </programme>
-  <programme start="20261201195500 +0300" stop="20261201213000 +0300" channel="z16">
+  <programme start="20261201195500 -0300" stop="20261201213000 -0300" channel="z16">
     <title lang="es">La pantera rosa</title>
     <desc lang="es">Cuando el entrenador de un equipo de fútbol es asesinado en un estadio, su valioso anillo con el diamante Pantera Rosa es robado. El ambicioso Director Dreyfus asignará el caso al torpe Clouseau para que lo resuelva, nombrándole al mismo tiempo inspector. Sin embargo, su verdadera intención es distraer a la prensa mientras trata de resolver el mismo el caso.</desc>
   </programme>
@@ -616,11 +601,6 @@
     <desc>El geólogo Adrian Helmsley, descubre de que el núcleo de la Tierra se está calentando. Teme que la corteza se vuelva inestable, coincidiendo con las predicciones mayas del fin del mundo. Entre tanto, los líderes del mundo "venden" plazas para escapar del cataclismo. El escrito...</desc>
     <category>Acción</category>
   </programme>
-  <programme start="20261201174543 +0000" stop="20261201192246 +0000" channel="z21">
-    <title>Soy Leyenda</title>
-    <desc>Año 2012. Robert Neville es el último hombre vivo que hay sobre la Tierra, pero no está solo. Los demás seres humanos se han convertido en unos mutantes nocturnos llamados “Darkseekers” y todos ansían beber su sangre. Durante el día vive en estado de alerta, como un cazador, y...</desc>
-    <category>Drama</category>
-  </programme>
   <programme start="20261201175000 +0000" stop="20261201181500 +0000" channel="z17">
     <title lang="es">Parks and Recreation • El rescate</title>
     <desc lang="es">El rescate | Leslie intenta ayudar a que una tienda de videos en quiebra permanezca abierta. Chris aconseja a Tom sobre cómo tratar con un empleado difícil. Ann intenta obligar a April a ser su amiga.</desc>
@@ -628,11 +608,6 @@
   <programme start="20261201175000 +0000" stop="20261201184500 +0000" channel="z19">
     <title lang="es">Apples Never Fall • Stan</title>
     <desc lang="es">Stan | El comportamiento errático de Stan genera sospechas cuando sale a la superficie una nueva prueba condenatoria.</desc>
-  </programme>
-  <programme start="20261201175240 +0000" stop="20261201193725 +0000" channel="z22">
-    <title>Zootopia</title>
-    <desc>Decidida a demostrar su valía, la oficial Judy Hopps, la primera conejita de la fuerza policial de Zootopia, aprovecha la oportunidad de resolver su primer caso, incluso si eso significa asociarse con el zorro estafador Nick Wilde para resolver el misterio.</desc>
-    <category>Animación</category>
   </programme>
   <programme start="20261201180000 +0000" stop="20261201184500 +0000" channel="z18">
     <title lang="es">The Real Murders of Orange County • Mentiras mortales</title>
@@ -647,7 +622,7 @@
     <title lang="es">The Office • La subasta benéfica</title>
     <desc lang="es">La subasta benéfica | Luego de la tercera cita entre Michael y Holly, ocurre un robo en Dunder Mifflin, y Michael decide organizar una subasta a beneficio para reponer lo robado. Por otro lado Dwight le pide consejo a Phyllis para intentar recuperar a Angela y Jim está celoso de los nuevos amigos de Pam.</desc>
   </programme>
-  <programme start="20261201213000 +0300" stop="20261201230000 +0300" channel="z16">
+  <programme start="20261201213000 -0300" stop="20261201230000 -0300" channel="z16">
     <title lang="es">La Pantera Rosa 2</title>
     <desc lang="es">Secuela de "La pantera rosa", de 2006. el Inspector Jacques Clouseau forma un equipo de detectives internacionales tan torpes como él. Su misión: capturar a un ladrón especializado en el robo de objetos históricos, que viaja por todo el mundo.</desc>
   </programme>
@@ -713,7 +688,7 @@
     <title lang="es">Ghosts • ¡Hola</title>
     <desc lang="es">¡Hola | Cuando Sam piensa que está loca porque sigue viendo fantasmas en Woodstone Mansion, trata de no hacerles caso, lo que hace que ellos se empecinen más en hacer que ella reconozca que son reales.</desc>
   </programme>
-  <programme start="20261201230000 +0300" stop="20261202004000 +0300" channel="z16">
+  <programme start="20261201230000 -0300" stop="20261202004000 -0300" channel="z16">
     <title lang="es">Al borde del abismo</title>
     <desc lang="es">El ex policía Nick Cassidy, luego de ser condenado a una pena de veinticinco años de prisión por el robo de un diamante de cuarenta millones de dólares, logra escapar de sus guardias. Tras su fuga, éste sube a la cornisa de uno de los pisos más altos de un hotel con la supuesta intención de suicidase. Mientras, el hermano del ahora villano utiliza la caótica situación como cubierta para infiltrarse en una de las altamente custodiadas propiedades del empresario David Englander, con el objetivo de realizar el hurto de una joya que podría probar la inocencia de su hermano.</desc>
   </programme>
@@ -784,7 +759,7 @@
     <title lang="es">Brooklyn Nine-Nine • El apartamento</title>
     <desc lang="es">El apartamento | Jake está en riesgo de perder su apartamento debido a una deuda y pide ayuda a Gina. Mientras tanto, Rosa y Charles chocan con uno de los oficiales de fin de semana, y Holt y Terry le piden a sus oficiales que se hagan autoevaluaciones.</desc>
   </programme>
-  <programme start="20261202004000 +0300" stop="20261202024000 +0300" channel="z16">
+  <programme start="20261202004000 -0300" stop="20261202024000 -0300" channel="z16">
     <title lang="es">Ad Astra: Hacia las estrellas</title>
     <desc lang="es">El astronauta Roy McBride emprende una misión a través de un implacable sistema solar, para descubrir la verdad sobre su desaparecido padre y su condenada expedición que ahora, 30 años después, amenaza el universo.</desc>
   </programme>
@@ -878,7 +853,7 @@
     <desc>Kim Possible (Sadie Stanley) es una chica normal y corriente que se dedica a salvar al mundo en su tiempo libre. Con la ayuda de su mejor amigo, Ron Stoppable (Sean Giambrone), pelea contra villanos y hace frente a un sinfín de amenazas.</desc>
     <category>Familia</category>
   </programme>
-  <programme start="20261202024000 +0300" stop="20261202044000 +0300" channel="z16">
+  <programme start="20261202024000 -0300" stop="20261202044000 -0300" channel="z16">
     <title lang="es">Stargate, la puerta del tiempo</title>
     <desc lang="es">En 1928, en Egipto, una expedición encuentra un dispositivo extraño. Años después el lingüista Dr. Daniel Jackson es invitado por una misteriosa mujer para descifrar un antiguo jeroglífico en una instalación militar. Pronto descubre que el dispositivo fue desarrollado por una civilización avanzada y abre un portal para teletransportarse a otro planeta. El Dr. Jackson se une a un equipo militar bajo el mando del coronel Jonathan O'Neil para explorar el nuevo mundo. Allí encuentran una tierra que recuerda a Egipto y a los humanos, en una cultura primitiva que adora y es esclava de Ra, el Dios del Sol. Pero pronto descubren el secreto del misterioso Stargate.</desc>
   </programme>
@@ -966,7 +941,7 @@
     <title lang="es">Apolo bajo fuego</title>
     <desc lang="es">Los agentes del MI6, Zara y Vincent, se enfrentan a una peligrosa misión tras ser secuestrados, a despiadados mercenarios, a traiciones del pasado y a una mortal amenaza de virus. Deben ser más listos que el líder mercenario Yuri Mishkin o arriesgarse al caos, desde Libia hasta Madrid.</desc>
   </programme>
-  <programme start="20261202044000 +0300" stop="20261202061000 +0300" channel="z16">
+  <programme start="20261202044000 -0300" stop="20261202061000 -0300" channel="z16">
     <title lang="es">🔴 Un gato con suerte</title>
     <desc lang="es">En vivo ║ Beckett es un gato mimado y egoísta que da por sentada la buena suerte que ha tenido. Sin embargo, todo está a punto de cambiar cuando pierde descuidadamente su novena vida. Sin vidas restantes y enfrentándose a lo inevitable, Beckett suplica que las cosas vuelvan a ser como antes.</desc>
   </programme>
@@ -1048,7 +1023,7 @@
     <desc>Rick Deckard deambula por la jungla de acero y microchips de la ciudad de Los Angeles del siglo XXI. Su misión: buscar androides genéticos criminales. Su orden: matarlos. Su delito: querer ser humanos.</desc>
     <category>Ciencia ficción</category>
   </programme>
-  <programme start="20261202061000 +0300" stop="20261202080000 +0300" channel="z16">
+  <programme start="20261202061000 -0300" stop="20261202080000 -0300" channel="z16">
     <title lang="es">El precio del mañana</title>
     <desc lang="es">En una sociedad en la que se ha conseguido anular el gen que provoca el envejecimiento, todas las personas aparenten tener 25 años. El tiempo se utiliza como moneda de cambio para evitar la superpoblación. Will es un hombre sin recursos que, después de ser acusado falsamente de haber cometido un crimen, decide huir, secuestrando en su camino a una joven heredera de una prestigiosa familia.</desc>
   </programme>
@@ -1150,7 +1125,7 @@
     <title lang="es">Parejas asesinas • Antoinette Martínez y Cameo Clines</title>
     <desc lang="es">Antoinette Martínez y Cameo Clines | Una serie que presenta relaciones cuya pasión acaba llevando a la manipulación y al asesinato. Recreaciones, testimonios y relatos ilustrarán algunos de los crímenes cometidos por parejas que llevaron al extremo el amor para convertirse en cómplices. En este episodio, una horrible ola de asesinatos en Texas desencadena una investigación que descubre una sórdida red de seducción y un par de asesinos impulsados por la codicia y la sed de sangre.</desc>
   </programme>
-  <programme start="20261202080000 +0300" stop="20261202100000 +0300" channel="z16">
+  <programme start="20261202080000 -0300" stop="20261202100000 -0300" channel="z16">
     <title lang="es">La llegada</title>
     <desc lang="es">Cuando naves extraterrestres comienzan a llegar a la Tierra, los altos mandos militares piden ayuda a la experta lingüista Louise Banks para intentar averiguar si los alienígenas vienen en son de paz o suponen una amenaza. La mujer intentará aprender a comunicarse con los extraños invasores, poseedores de un lenguaje propio, para dar con la verdadera y misteriosa razón de la visita extraterrestre.</desc>
   </programme>
@@ -1224,7 +1199,7 @@
     <desc>En 1879, llegan a la violenta ciudad de Tombstone, Arizona, Wyatt Earp y su familia, con la intención de retirarse y regentar un bar. Pero Earp es elegido sheriff del lugar y se tendrá que enfrentar con los Clanton, una pandilla que pretende la supremacía local.</desc>
     <category>Western</category>
   </programme>
-  <programme start="20261202100000 +0300" stop="20261202114500 +0300" channel="z16">
+  <programme start="20261202100000 -0300" stop="20261202114500 -0300" channel="z16">
     <title lang="es">🔴 Infinito</title>
     <desc lang="es">En vivo ║ Evan McCauley tiene habilidades que nunca aprendió y recuerdos de lugares que nunca visitó. Automedicado y al borde de un colapso mental, es llamado por un grupo secreto que se hace llamar Infinitos para rescatarlo y revelarle que sus recuerdos son reales.</desc>
   </programme>
@@ -1282,7 +1257,7 @@
     <desc>Condenado injustamente al asesinato de su esposa y sentenciado a muerte, Richard Kimble escapa de la justicia en un intento por encontrar al verdadero asesino y limpiar su nombre.</desc>
     <category>Acción</category>
   </programme>
-  <programme start="20261202114500 +0300" stop="20261202135500 +0300" channel="z16">
+  <programme start="20261202114500 -0300" stop="20261202135500 -0300" channel="z16">
     <title lang="es">Seven, los siete pecados capitales</title>
     <desc lang="es">Al detective de homicidios William R. Somerset, que está a punto de retirarse, le es asignado como compañero el joven e impulsivo, detective David Mills, recientemente transferido. Juntos empiezan a investigar una serie de asesinatos relacionados con los siete pecados capitales. En cada escena del crimen, Somerset y Mills encontrarán nuevas pistas que les conducirá al siguiente asesinato, razón por la cual crecerá la hipótesis de que están tras un asesino serial.</desc>
   </programme>
@@ -1372,7 +1347,7 @@
     <desc>Rodney Hojalata es un joven y genial inventor que sueña con hacer del mundo un lugar mejor. Cappy es una atractiva ejecutiva robot de la que Rodney se queda prendado al instante. Ratchet es el tirano corporativo; y luego está el Gran Soldador, un magistral inventor que ha perd...</desc>
     <category>Animación</category>
   </programme>
-  <programme start="20261202135500 +0300" stop="20261202154000 +0300" channel="z16">
+  <programme start="20261202135500 -0300" stop="20261202154000 -0300" channel="z16">
     <title lang="es">Las Brujas</title>
     <desc lang="es">A finales de 1967, un pequeño huérfano se va a vivir con su querida abuela a Demopolis, un pueblo de Alabama. Ambos tienen extraños encuentros con algunas brujas aparentemente glamorosas, pero absolutamente diabólicas; así que ella decide llevarse a su nieto a un hotel de lujo en la costa. Por desgracia, llegan exactamente al mismo tiempo que la Gran Bruja que reúne a sus colegas.</desc>
   </programme>
@@ -1468,7 +1443,7 @@
     <desc>Maxwell contrata a un profesor de francés para Brighton después de que él no aprobó el examen de francés, pero Maxwell inmediatamente se arrepiente de su decisión cuando el meloso francés le propone casamiento a Fran, pero la pregunta es: ¿el tutor desea Fran, o una visa?</desc>
     <category>Serie</category>
   </programme>
-  <programme start="20261202154000 +0300" stop="20261202173000 +0300" channel="z16">
+  <programme start="20261202154000 -0300" stop="20261202173000 -0300" channel="z16">
     <title lang="es">Paddington 2</title>
     <desc lang="es">Paddington, ahora felizmente establecido con los Brown, realiza una serie de trabajos ocasionales para comprar el regalo perfecto para su tía Lucy, pero se lo roban.</desc>
   </programme>
@@ -1595,7 +1570,7 @@
     <desc>Cuando legiones de monstruosas criaturas, denominadas Kaiju, comienzan a salir del mar, se inicia una guerra que acabará con millones de vidas y que consumirá los recursos de la humanidad durante interminables años. Para combatir a los Kaiju gigantes diseñan un tipo especial d...</desc>
     <category>Acción</category>
   </programme>
-  <programme start="20261202173000 +0300" stop="20261202180000 +0300" channel="z16">
+  <programme start="20261202173000 -0300" stop="20261202180000 -0300" channel="z16">
     <title lang="es">Hollywood on Set • La Gran Muralla; LEGO Batman: la película; ¡Huye!</title>
     <desc lang="es">La Gran Muralla; LEGO Batman: la película; ¡Huye! | Serie de películas que muestra lo que ocurre detrás de escena en los últimos estrenos, entre los que se incluyen "La Gran Muralla", "LEGO Batman Película" y "¡Huye!".</desc>
   </programme>
@@ -1649,7 +1624,7 @@
     <title lang="es">Parejas asesinas • Sonia Weidenfelder y Rick Spaulding</title>
     <desc lang="es">Sonia Weidenfelder y Rick Spaulding | Una serie que presenta relaciones cuya pasión acaba llevando a la manipulación y al asesinato. Recreaciones, testimonios y relatos ilustrarán algunos de los crímenes cometidos por parejas que llevaron al extremo el amor para convertirse en cómplices. En este episodio, el asesinato de una joven madre en Oklahoma por invasión de hogares inicia una investigación que revela un romance vengativo y una conspiración de asesinato arraigada en la obsesión y la codicia.</desc>
   </programme>
-  <programme start="20261202180000 +0300" stop="20261202183000 +0300" channel="z16">
+  <programme start="20261202180000 -0300" stop="20261202183000 -0300" channel="z16">
     <title lang="es">Hollywood on Set • Mujer Maravilla; Las aventuras del Capitán Calzoncillos: la película; Piratas del Caribe: La Venganza de Salazar</title>
     <desc lang="es">Mujer Maravilla; Las aventuras del Capitán Calzoncillos: la película; Piratas del Caribe: La Venganza de Salazar | Un detrás de cámaras de tres grandes películas: "El capitán del mar: El lado más lejano del mundo", "En compañía del miedo" y "Desaparecidos".</desc>
   </programme>
@@ -1684,7 +1659,7 @@
     <desc>El 31 de octubre de 1693, durante los juicios por brujería de Salem, Thackery Binx ve a su hermana Emily adentrarse en el bosque dirigiéndose a la cabaña de tres brujas. Allí, las hermanas Sanderson, Winifred, Mary y Sarah, hacen un hechizo en Emily para absorber su juventud y...</desc>
     <category>Fantasía</category>
   </programme>
-  <programme start="20261202183000 +0300" stop="20261202190000 +0300" channel="z16">
+  <programme start="20261202183000 -0300" stop="20261202190000 -0300" channel="z16">
     <title lang="es">Hollywood on Set • Dunkerque; Atómica; Annabelle 2: la creación</title>
     <desc lang="es">Dunkerque; Atómica; Annabelle 2: la creación | El detrás de cámaras de "Dunkirk", "Atómica" y "Annabelle 2: La creación del mal".</desc>
   </programme>
@@ -1722,7 +1697,7 @@
     <desc>Los Drs. Venkman, Stantz y Epengler, son tres doctores en parapsicología que se quedan sin empleo tras quedar excluidos de una beca universitaria de investigación. Entonces deciden formar la empresa "Los Cazafantasmas", dedicada a limpiar Nueva York de ectoplasmas. El aumento...</desc>
     <category>Comedia</category>
   </programme>
-  <programme start="20261202190000 +0300" stop="20261202203000 +0300" channel="z16">
+  <programme start="20261202190000 -0300" stop="20261202203000 -0300" channel="z16">
     <title lang="es">Trolls 2: Gira mundial</title>
     <desc lang="es">Cuando un rey y una reina del rock and roll se disponen a destruir otras formas de música, Poppy y Branch se embarcan en una osada misión de unir a seis tribus de trolls diferentes para salvar las diversas melodías y evitar que se extingan.</desc>
   </programme>
@@ -1788,7 +1763,7 @@
     <title lang="es">Based on a True Story • Oro líquido</title>
     <desc lang="es">Oro líquido | En la segunda temporada, Ava y Nathan Bartlett acaban de ser padres hace tres meses. Centrada en cuidar de su familia, Ava está decidida a resistirse a su obsesión por los crímenes reales y volver a trabajar como agente inmobiliario, mientras Nathan entrena a clientes privados de tenis.</desc>
   </programme>
-  <programme start="20261202203000 +0300" stop="20261202222500 +0300" channel="z16">
+  <programme start="20261202203000 -0300" stop="20261202222500 -0300" channel="z16">
     <title lang="es">Espejos siniestros</title>
     <desc lang="es">Ben Carson ha sido suspendido de su trabajo en el Departamento de Policía de Nueva York, echo que le llevó al alcoholismo y desató la ira que le alejó de su esposa e hijos. Ansioso por superarlo y reunirse de nuevo con su familia, Carson se emplea como vigilante nocturno en las calcinadas ruinas de los almacenes Mayflower. Mientras patrulla por los espeluznantes y chamuscados restos de los almacenes Mayflower, advierte algo siniestro en los espejos que adornan sus paredes. En su inmenso cristal se reflejan unas imágenes terroríficas que le inquietan profundamente.</desc>
   </programme>
@@ -1864,7 +1839,7 @@
     <desc>Mel, Ivy, Carlos y Jay vuelven a la Isla Perdido para encontrar a los nuevos niños de los malvados conocidos y tomarlos consigo para el estudio en la escuela Auradona. Mientras se encuentren en la Isla, hay una ruptura de la barrera, y Mel decide cerrarlo para siempre, temiend...</desc>
     <category>Familia</category>
   </programme>
-  <programme start="20261202222500 +0300" stop="20261203000500 +0300" channel="z16">
+  <programme start="20261202222500 -0300" stop="20261203000500 -0300" channel="z16">
     <title lang="es">M3GAN</title>
     <desc lang="es">M3GAN es una maravilla de la inteligencia artificial, una muñeca realista programada para ser la mejor compañera de los niños y la mayor aliada de los padres. Diseñada por Gemma, M3GAN es capaz de escuchar, observar y aprender mientras se convierte en amiga, profesora, compañera de juegos y protectora del niño al que se vincule. Cuando, inesperadamente, Gemma se convierte en la tutora legal de Cady, su sobrina huérfana de 9 años, no sabe muy bien qué hacer ni se siente preparada para ejercer de madre. Sometida a un intenso estrés laboral, Gemma decide vincular su prototipo de M3GAN a Cady en un intento de resolver ambos problemas, pero no tardará en descubrir las inimaginables consecuencias de su decisión.</desc>
   </programme>
@@ -1943,7 +1918,7 @@
     <desc>Un hombre descubre que en realidad es un personaje dentro de un videojuego. Guy (Ryan Reynolds) trabaja como cajero de un banco, es un tipo alegre y solitario al que nada la amarga el día. Incluso si le utilizan como rehén durante un atraco a su banco, él sigue sonriendo como...</desc>
     <category>Comedia</category>
   </programme>
-  <programme start="20261203000500 +0300" stop="20261203015000 +0300" channel="z16">
+  <programme start="20261203000500 -0300" stop="20261203015000 -0300" channel="z16">
     <title lang="es">El peso del talento</title>
     <desc lang="es">Insatisfecho creativamente y en deudas de dinero, Nicolas Cage se ve forzado a aceptar 1 millón de dólares a cambio de asistir a la fiesta de cumpleaños de un obsesivo fanático: Javi. Las cosas cambian inesperadamente cuando Nicolas Cage es reclutado por la CIA para ayudar a atrapar a Javi, quien no es lo que parece, obligándolo a reencarnar sus personajes más icónicos y amados, con tal de salvarse a sí mismo y a los suyos de este complicado enredo.</desc>
   </programme>
@@ -2009,7 +1984,7 @@
     <desc>Herido en África durante la Segunda Guerra Mundial, el nazi Cnel Claus von Stauffenberg vuelve a su Alemania natal y se afilia a la Resistencia en un plan audaz de crear a un gobierno de la oposición y matar a Adolf Hitler. Cuando los acontecimientos se despliegan de modo que...</desc>
     <category>Drama</category>
   </programme>
-  <programme start="20261203015000 +0300" stop="20261203042000 +0300" channel="z16">
+  <programme start="20261203015000 -0300" stop="20261203042000 -0300" channel="z16">
     <title lang="es">Perdida</title>
     <desc lang="es">El día de su aniversario, Nick informa que su esposa Amy ha desaparecido. Pronto la presión policial y mediática hace que el retrato de felicidad doméstica que ofrece Nick empiece a tambalearse, y su extraña conducta lo convierte en sospechoso.</desc>
   </programme>
@@ -2126,7 +2101,7 @@
     <desc>Cuando los Elfos Oscuros intentan hundir el universo en la oscuridad, Thor debe embarcarse en un peligroso y personal viaje que lo reunirá con la doctora Jane Foster.</desc>
     <category>Acción</category>
   </programme>
-  <programme start="20261203042000 +0300" stop="20261203055000 +0300" channel="z16">
+  <programme start="20261203042000 -0300" stop="20261203055000 -0300" channel="z16">
     <title lang="es">🔴 8 minutos antes de morir</title>
     <desc lang="es">En vivo ║ El capitán Colter Stevens, un soldado que forma parte de un programa experimental del gobierno para investigar un atentado terrorista, despierta en la piel de un viajero del tiempo cuya misión es vivir una y otra vez el atentado a un tren, hasta que consiga averiguar quién es el culpable, guiado por una oficial de comunicaciones que controlará a este guardia en su marcha.</desc>
   </programme>
@@ -2184,7 +2159,7 @@
     <title lang="es">The Office • El superávit</title>
     <desc lang="es">El superávit | Michael debe decidir en qué gastar un superávit de 4.300 dólares antes de que termine el día, lo que genera una pelea de bandos entre los empleados. Por otro lado, Andy y Angela se dirigen a la granja para planear su boda.,</desc>
   </programme>
-  <programme start="20261203055000 +0300" stop="20261203081000 +0300" channel="z16">
+  <programme start="20261203055000 -0300" stop="20261203081000 -0300" channel="z16">
     <title lang="es">🔴 El Legado Bourne</title>
     <desc lang="es">En vivo ║ El agente Aaron Cross es otro producto creado por el eficiente programa Outcome. Estos agentes han sido diseñados y entrenados para funcionar en solitario en misiones altamente arriesgadas. Sin embargo, el programa se convierte en un peligro cuando se sabe que la historia de Bourne va a pasar a ser de dominio público. Entonces los altos mandos de la agencia, responsables de Treadstone y BlackBriar, deciden tomar una solución drástica.</desc>
   </programme>
@@ -2327,7 +2302,7 @@
     <desc>La vida de Shaun es un callejón sin salida. Se pasa la vida en la taberna local con su amigo íntimo Ed, discute con su madre y descuida a su novia, Liz. Cuando Liz le deja plantado. Shaun decide, finalmente, poner su vida en orden. Tiene que reconquistar el corazón de su novia...</desc>
     <category>Terror</category>
   </programme>
-  <programme start="20261203081000 +0300" stop="20261203100000 +0300" channel="z16">
+  <programme start="20261203081000 -0300" stop="20261203100000 -0300" channel="z16">
     <title lang="es">🔴 Un espía y medio</title>
     <desc lang="es">En vivo ║ Un letal agente del la CIA (Johnson), víctima de acoso escolar en su adolescencia, vuelve a casa para asistir a una reunión de antiguos alumnos. Con la excusa de estar trabajando en un caso secreto, consigue la ayuda del chico popular en los años de Instituto (Hart), que ahora es un aburrido contable y vive añorando sus años de gloria. Para cuando el pobre oficinista se da cuenta del embrollo en el que se está metiendo, es demasiado tarde para desentenderse y su nuevo amigo, con maniobras cada vez más impredecibles, le arrastra a un mundo de tiroteos, traiciones y espionaje que les obligará a jugarse el cuello en incontables ocasiones.</desc>
   </programme>
@@ -2400,7 +2375,7 @@
     <desc>Después de escapar de Jack y su pandilla, Jesse Pinkman huye de la policía e intenta escapar de su propia tormenta interna.</desc>
     <category>Crimen</category>
   </programme>
-  <programme start="20261203100000 +0300" stop="20261203121500 +0300" channel="z16">
+  <programme start="20261203100000 -0300" stop="20261203121500 -0300" channel="z16">
     <title lang="es">Rápidos y furiosos: Hobbs &amp; Shaw</title>
     <desc lang="es">El abogado Luke Hobbs y el marginado Deckard Shaw forman una alianza improbable cuando un villano cibernético amenaza el futuro de la humanidad.</desc>
   </programme>
@@ -2501,7 +2476,7 @@
     <desc>Un padre y su hija adolescente asisten a un concierto de pop, donde se dan cuenta de que están en el centro de un evento oscuro y siniestro.</desc>
     <category>Crimen</category>
   </programme>
-  <programme start="20261203121500 +0300" stop="20261203135500 +0300" channel="z16">
+  <programme start="20261203121500 -0300" stop="20261203135500 -0300" channel="z16">
     <title lang="es">Vampiros del día</title>
     <desc lang="es">2019, los vampiros dominan la Tierra, se alimentan de sangre de los seres humanos, cuya cacería los ha puesto al borde de la extinción. La salvación está en manos de un grupo de vampiros y humanos que buscan una nueva forma de alimentación.</desc>
   </programme>
@@ -2564,7 +2539,7 @@
     <desc>Los apaches han accedido, muy a su pesar, a vivir confinados en una reserva. Pero no todos ellos son capaces de adaptarse a su nueva forma de vida como cultivadores de maíz; uno en particular, Gerónimo, rechaza las condiciones de rendición impuestas por el Gobierno de los Esta...</desc>
     <category>Western</category>
   </programme>
-  <programme start="20261203135500 +0300" stop="20261203163000 +0300" channel="z16">
+  <programme start="20261203135500 -0300" stop="20261203163000 -0300" channel="z16">
     <title lang="es">Spider-Man: Sin camino a casa</title>
     <desc lang="es">La identidad secreta de Peter Parker se revela al mundo entero. Desesperado por ayuda, Peter recurre al Doctor Strange para hacer que el mundo olvide que él es Spider-Man. Pero el hechizo sale terriblemente mal y destroza el multiverso, haciendo que villanos de mundos paralelos aparezcan para destruir el planeta.</desc>
   </programme>
@@ -2705,7 +2680,7 @@
     <title lang="es">Accidente, suicidio, o asesinato • Jugando con fuego</title>
     <desc lang="es">Jugando con fuego | Tras ser descubiertos dos cuerpos entre las cenizas de un sospechoso incendio en una casa, comienza la búsqueda de un antiguo amante abandonado.</desc>
   </programme>
-  <programme start="20261203163000 +0300" stop="20261203170000 +0300" channel="z16">
+  <programme start="20261203163000 -0300" stop="20261203170000 -0300" channel="z16">
     <title lang="es">Hollywood on Set • Hasta pronto, Christopher Robin; Feliz día de tu muerte; Tan distinto como yo</title>
     <desc lang="es">Hasta pronto, Christopher Robin; Feliz día de tu muerte; Tan distinto como yo | Imágenes del rodaje de "Adiós, Christopher Robin", "Feliz cumpleaños" y "Todos somos iguales".</desc>
   </programme>
@@ -2739,7 +2714,7 @@
     <desc>Cuando Candy, un poli chapuza y Levy, un inepto abogado, pierden sus trabajos, se juntan en la Compañía de Seguridad “Perro guardián”. Después de un ridículo entrenamiento están listos para salir. Pero no pueden parar los robos que se siguen produciendo delante de sus narices....</desc>
     <category>Acción</category>
   </programme>
-  <programme start="20261203170000 +0300" stop="20261203173000 +0300" channel="z16">
+  <programme start="20261203170000 -0300" stop="20261203173000 -0300" channel="z16">
     <title lang="es">Hollywood on Set</title>
     <desc lang="es">Descubra el mundo apasionado y desconocido del rodaje y todos los secretos que no se muestran en la televisión.</desc>
   </programme>
@@ -2769,7 +2744,7 @@
     <title lang="es">Parejas asesinas • Brooklyn Reynolds y Christopher Evans</title>
     <desc lang="es">Brooklyn Reynolds y Christopher Evans | Cuando una pareja amorosa es asesinada en su casa, la investigación descubre un romance prohibido entre dos jóvenes amantes dispuestos a hacer cualquier cosa para obtener lo que desean.</desc>
   </programme>
-  <programme start="20261203173000 +0300" stop="20261203180000 +0300" channel="z16">
+  <programme start="20261203173000 -0300" stop="20261203180000 -0300" channel="z16">
     <title lang="es">Hollywood on Set • The Post: los oscuros secretos del Pentágono; Bright; 12 Valientes</title>
     <desc lang="es">The Post: los oscuros secretos del Pentágono; Bright; 12 Valientes | Actores y cineastas visionarios comparten detalles y aspectos memorables durante la creación de cada película.</desc>
   </programme>
@@ -2828,7 +2803,7 @@
     <title lang="es">Parejas asesinas • Jenna Oakley y Kenneth Nigh</title>
     <desc lang="es">Jenna Oakley y Kenneth Nigh | Una serie que presenta relaciones cuya pasión acaba llevando a la manipulación y al asesinato. Recreaciones, testimonios y relatos ilustrarán algunos de los crímenes cometidos por parejas que llevaron al extremo el amor para convertirse en cómplices. En este episodio, el asesinato de una mujer dentro de su casa de Kentucky desencadena una investigación que revela un romance de menores alimentado por la obsesión y la ira.</desc>
   </programme>
-  <programme start="20261203180000 +0300" stop="20261203182500 +0300" channel="z16">
+  <programme start="20261203180000 -0300" stop="20261203182500 -0300" channel="z16">
     <title lang="es">Hollywood on Set • La Gran Muralla; LEGO Batman: la película; ¡Huye!</title>
     <desc lang="es">La Gran Muralla; LEGO Batman: la película; ¡Huye! | Serie de películas que muestra lo que ocurre detrás de escena en los últimos estrenos, entre los que se incluyen "La Gran Muralla", "LEGO Batman Película" y "¡Huye!".</desc>
   </programme>
@@ -2867,7 +2842,7 @@
     <title lang="es">Brooklyn Nine-Nine • El topo</title>
     <desc lang="es">El topo | Hay un espía en la comisaría y Holt y Jake necesitan averiguar quién es antes de que la subjefa Madeline Wuntch se entere. Mientras tanto, Terry y Rosa visitan una discoteca silenciosa para descubrir pistas para su nueva fuerza antidrogas.</desc>
   </programme>
-  <programme start="20261203182500 +0300" stop="20261203185500 +0300" channel="z16">
+  <programme start="20261203182500 -0300" stop="20261203185500 -0300" channel="z16">
     <title lang="es">Hollywood on Set • Operación Red Sparrow; Así es la vida; Círculo de mentiras</title>
     <desc lang="es">Operación Red Sparrow; Así es la vida; Círculo de mentiras | "Operación Red Sparrow" sigue a una espía rusa entrenada en el arte de la seducción. "Así es la vida" narra la historia de un espíritu que despierta cada día en un cuerpo diferente. "Círculo de mentiras" se centra en un profesor que se convierte en el principal sospechoso de un crimen.</desc>
   </programme>
@@ -2891,7 +2866,7 @@
     <title lang="es">Brooklyn Nine-Nine • Jake y Sophia</title>
     <desc lang="es">Jake y Sophia | Jake hace buenas migas con Sophia, una mujer que conoce en un bar, pero se entera de que ella es la abogada defensora de un sospechoso a quien él está tratando de encarcelar. Mientras tanto, Gina y Charles intentan dejar atrás su relación.</desc>
   </programme>
-  <programme start="20261203185500 +0300" stop="20261203192500 +0300" channel="z16">
+  <programme start="20261203185500 -0300" stop="20261203192500 -0300" channel="z16">
     <title lang="es">Hollywood on Set • Un viaje en el tiempo; Los extraños: Cacería nocturna; Pablo, Apóstol de Cristo</title>
     <desc lang="es">Un viaje en el tiempo; Los extraños: Cacería nocturna; Pablo, Apóstol de Cristo | Actores y cineastas visionarios comparten detalles y aspectos memorables durante la creación de cada película.</desc>
   </programme>
@@ -2913,7 +2888,7 @@
     <title lang="es">Parks and Recreation • ¿Ahora están mejor</title>
     <desc lang="es">¿Ahora están mejor | Leslie conmemora su primer año como concejal de la ciudad. April recibe noticias que le cambian la vida. Tom considera una oportunidad de negocio.</desc>
   </programme>
-  <programme start="20261203192500 +0300" stop="20261203205500 +0300" channel="z16">
+  <programme start="20261203192500 -0300" stop="20261203205500 -0300" channel="z16">
     <title lang="es">Negra Navidad</title>
     <desc lang="es">Un grupo de alumnas es acosado por un extraño durante sus vacaciones de Navidad. Eso es hasta que la joven hermandad de mujeres descubre que el asesino es parte de una conspiración clandestina de la universidad.</desc>
   </programme>
@@ -2985,7 +2960,7 @@
     <desc>Cuando no están llenando estadios, las superestrellas del k‑pop Rumi, Mira y Zoey usan sus superpoderes secretos para proteger a sus fans de amenazas sobrenaturales.</desc>
     <category>Fantasía</category>
   </programme>
-  <programme start="20261203205500 +0300" stop="20261203224000 +0300" channel="z16">
+  <programme start="20261203205500 -0300" stop="20261203224000 -0300" channel="z16">
     <title lang="es">El precio del mañana</title>
     <desc lang="es">En una sociedad en la que se ha conseguido anular el gen que provoca el envejecimiento, todas las personas aparenten tener 25 años. El tiempo se utiliza como moneda de cambio para evitar la superpoblación. Will es un hombre sin recursos que, después de ser acusado falsamente de haber cometido un crimen, decide huir, secuestrando en su camino a una joven heredera de una prestigiosa familia.</desc>
   </programme>
@@ -3029,7 +3004,7 @@
     <desc>Mavis y Johnny planean ir con Drácula y sus amigos a unas vacaciones en un crucero de monstruos de lujo, donde Drácula se enamora de la capitana del barco, Ericka, sin que sepan que ella es descendiente de Abraham Van Helsing, el famoso cazador de monstruos.</desc>
     <category>Animación</category>
   </programme>
-  <programme start="20261203224000 +0300" stop="20261204002500 +0300" channel="z16">
+  <programme start="20261203224000 -0300" stop="20261204002500 -0300" channel="z16">
     <title lang="es">Assassin's Creed</title>
     <desc lang="es">Gracias a una tecnología revolucionaria que permite el acceso a los recuerdos genéticos, Callum Lynch revive las aventuras de Aguilar, un antepasado suyo que vivió en la España del siglo XV. Así descubre que es descendiente de una misteriosa organización secreta, los Asesinos, y que posee las habilidades y los conocimientos necesarios para enfrentarse a la poderosa y temible organización de los Templarios en la época actual.</desc>
   </programme>
